@@ -1,0 +1,801 @@
+order_id,refund_reason,refund_amount
+O003160,Customer Return,226
+O016451,Damaged,43
+O009206,Customer Return,355
+O006814,Late Delivery,297
+O006688,Customer Return,49
+O006061,Damaged,393
+O015036,Late Delivery,214
+O016850,Damaged,69
+O006117,Customer Return,246
+O007594,Late Delivery,360
+O011007,Late Delivery,397
+O000728,Damaged,241
+O016758,Customer Return,316
+O012608,Damaged,84
+O014999,Damaged,212
+O008848,Customer Return,129
+O000462,Damaged,377
+O002202,Late Delivery,306
+O017477,Customer Return,394
+O015403,Damaged,373
+O013977,Customer Return,235
+O000577,Customer Return,224
+O009918,Customer Return,293
+O007252,Customer Return,371
+O015573,Late Delivery,241
+O006581,Damaged,232
+O011953,Damaged,302
+O006692,Damaged,373
+O015723,Late Delivery,331
+O002485,Late Delivery,99
+O011557,Late Delivery,77
+O008619,Damaged,25
+O008610,Late Delivery,49
+O005061,Damaged,105
+O002525,Damaged,317
+O015452,Late Delivery,355
+O008757,Customer Return,31
+O011650,Late Delivery,67
+O015003,Late Delivery,391
+O016221,Damaged,193
+O001851,Damaged,290
+O006740,Late Delivery,163
+O011304,Damaged,147
+O006060,Customer Return,121
+O013611,Late Delivery,89
+O004380,Customer Return,207
+O016568,Damaged,331
+O009196,Late Delivery,310
+O009714,Damaged,150
+O003170,Damaged,278
+O006674,Customer Return,324
+O016567,Late Delivery,276
+O013929,Customer Return,392
+O014790,Late Delivery,376
+O012613,Customer Return,135
+O009872,Damaged,120
+O004680,Late Delivery,358
+O003868,Customer Return,285
+O001130,Damaged,199
+O000269,Late Delivery,57
+O011331,Late Delivery,194
+O000307,Damaged,115
+O003048,Damaged,194
+O005882,Late Delivery,369
+O014258,Damaged,264
+O014850,Damaged,117
+O008595,Late Delivery,168
+O000740,Late Delivery,165
+O009004,Late Delivery,244
+O017270,Customer Return,307
+O000807,Customer Return,125
+O004518,Late Delivery,94
+O003300,Damaged,338
+O007156,Late Delivery,160
+O013036,Late Delivery,48
+O005093,Damaged,324
+O006046,Customer Return,399
+O006563,Damaged,378
+O000577,Customer Return,360
+O000600,Customer Return,215
+O008852,Customer Return,165
+O002473,Late Delivery,254
+O010211,Customer Return,125
+O009793,Damaged,341
+O001822,Damaged,27
+O002046,Customer Return,67
+O009415,Customer Return,174
+O008591,Late Delivery,399
+O001945,Customer Return,236
+O003215,Late Delivery,64
+O008845,Customer Return,281
+O013796,Damaged,399
+O003759,Late Delivery,57
+O014697,Late Delivery,222
+O009474,Customer Return,105
+O010436,Damaged,112
+O003715,Damaged,258
+O015581,Late Delivery,97
+O012090,Late Delivery,140
+O013517,Late Delivery,274
+O009396,Late Delivery,35
+O005830,Late Delivery,272
+O000042,Damaged,145
+O009355,Damaged,295
+O003343,Damaged,93
+O012176,Damaged,21
+O016360,Late Delivery,208
+O005219,Customer Return,185
+O010744,Damaged,163
+O011837,Late Delivery,32
+O014731,Damaged,59
+O007017,Late Delivery,116
+O005279,Customer Return,67
+O001019,Customer Return,367
+O010944,Late Delivery,167
+O004626,Customer Return,222
+O013529,Damaged,179
+O015995,Damaged,280
+O001721,Damaged,381
+O016971,Damaged,324
+O001660,Customer Return,378
+O014591,Damaged,350
+O012192,Customer Return,346
+O016943,Damaged,224
+O000281,Customer Return,340
+O000010,Late Delivery,224
+O008127,Late Delivery,155
+O013558,Damaged,109
+O013501,Late Delivery,188
+O004187,Damaged,352
+O008253,Customer Return,205
+O000755,Damaged,27
+O011550,Customer Return,308
+O013935,Customer Return,354
+O011309,Damaged,106
+O000950,Late Delivery,79
+O012025,Damaged,325
+O009939,Late Delivery,335
+O005338,Damaged,72
+O005642,Customer Return,137
+O013128,Customer Return,25
+O004422,Late Delivery,316
+O007739,Damaged,22
+O016468,Late Delivery,231
+O001873,Late Delivery,84
+O005798,Damaged,49
+O003318,Late Delivery,62
+O015636,Damaged,357
+O012790,Customer Return,356
+O001068,Damaged,208
+O016321,Damaged,276
+O001532,Customer Return,63
+O009726,Customer Return,79
+O012654,Late Delivery,91
+O006341,Damaged,218
+O001588,Customer Return,326
+O006456,Customer Return,310
+O010881,Damaged,201
+O008403,Damaged,182
+O005880,Customer Return,129
+O007718,Customer Return,322
+O010450,Late Delivery,399
+O009726,Customer Return,216
+O007949,Customer Return,85
+O011970,Damaged,339
+O008187,Late Delivery,331
+O008740,Late Delivery,365
+O011353,Damaged,223
+O015245,Late Delivery,335
+O012555,Damaged,305
+O005608,Customer Return,338
+O004308,Damaged,332
+O007639,Damaged,384
+O016542,Customer Return,103
+O012957,Late Delivery,309
+O016138,Customer Return,39
+O003549,Damaged,203
+O007778,Late Delivery,292
+O001692,Damaged,339
+O003220,Late Delivery,58
+O017184,Customer Return,170
+O012458,Late Delivery,294
+O003312,Customer Return,201
+O007899,Customer Return,331
+O011358,Customer Return,34
+O001853,Damaged,304
+O002221,Customer Return,86
+O014844,Late Delivery,111
+O013355,Late Delivery,159
+O003366,Damaged,352
+O016011,Late Delivery,50
+O003397,Damaged,227
+O013254,Damaged,335
+O011471,Damaged,98
+O004937,Customer Return,126
+O010507,Customer Return,74
+O010519,Damaged,300
+O006657,Damaged,185
+O006732,Customer Return,182
+O012248,Customer Return,174
+O010829,Late Delivery,280
+O000714,Damaged,89
+O000042,Late Delivery,269
+O003157,Late Delivery,309
+O002936,Customer Return,127
+O014232,Damaged,266
+O016968,Late Delivery,202
+O001610,Damaged,297
+O015479,Late Delivery,131
+O017506,Late Delivery,362
+O004942,Late Delivery,79
+O009876,Late Delivery,236
+O006155,Late Delivery,326
+O010868,Late Delivery,341
+O001843,Damaged,136
+O013984,Damaged,272
+O017437,Damaged,374
+O010312,Customer Return,188
+O000209,Damaged,369
+O010701,Late Delivery,250
+O003189,Damaged,364
+O005878,Late Delivery,55
+O000204,Late Delivery,397
+O012036,Customer Return,306
+O014322,Damaged,387
+O009094,Customer Return,228
+O005128,Customer Return,162
+O011215,Customer Return,329
+O017763,Damaged,379
+O006987,Late Delivery,291
+O009979,Customer Return,369
+O017474,Damaged,264
+O017303,Customer Return,282
+O012305,Damaged,199
+O006513,Damaged,140
+O016498,Customer Return,142
+O001296,Customer Return,381
+O005905,Customer Return,158
+O016773,Damaged,225
+O016893,Damaged,49
+O017001,Late Delivery,217
+O007406,Damaged,27
+O010808,Damaged,115
+O005571,Damaged,101
+O008688,Customer Return,92
+O010366,Damaged,197
+O003720,Late Delivery,398
+O001153,Damaged,212
+O003058,Customer Return,28
+O012661,Damaged,169
+O006019,Damaged,152
+O011614,Damaged,75
+O004327,Damaged,350
+O013651,Customer Return,248
+O004208,Late Delivery,103
+O012661,Late Delivery,220
+O015404,Customer Return,264
+O001974,Customer Return,245
+O010142,Damaged,385
+O012426,Late Delivery,60
+O005122,Customer Return,166
+O009498,Customer Return,68
+O003828,Customer Return,43
+O010862,Damaged,269
+O012707,Customer Return,289
+O011910,Damaged,176
+O001357,Customer Return,168
+O012963,Damaged,189
+O014186,Customer Return,349
+O008252,Customer Return,270
+O003649,Late Delivery,191
+O001996,Customer Return,200
+O012402,Late Delivery,139
+O003774,Damaged,21
+O000121,Late Delivery,344
+O015787,Damaged,32
+O004439,Customer Return,294
+O015035,Customer Return,317
+O013183,Customer Return,266
+O015242,Customer Return,57
+O017211,Late Delivery,88
+O010117,Damaged,195
+O008142,Late Delivery,337
+O003032,Customer Return,327
+O013005,Customer Return,344
+O006857,Customer Return,319
+O004686,Late Delivery,386
+O000680,Damaged,249
+O015600,Late Delivery,36
+O000575,Late Delivery,212
+O000728,Damaged,322
+O013186,Customer Return,56
+O005107,Damaged,253
+O005906,Late Delivery,350
+O017649,Customer Return,80
+O001759,Customer Return,113
+O010834,Late Delivery,160
+O011923,Customer Return,236
+O009639,Late Delivery,310
+O005410,Late Delivery,108
+O017523,Late Delivery,278
+O014832,Damaged,283
+O015887,Damaged,339
+O015819,Customer Return,130
+O002734,Damaged,391
+O011498,Late Delivery,398
+O005007,Late Delivery,348
+O015826,Damaged,168
+O013810,Late Delivery,142
+O014914,Customer Return,48
+O017596,Damaged,389
+O013950,Late Delivery,136
+O013112,Late Delivery,386
+O006728,Damaged,382
+O004268,Customer Return,235
+O009667,Damaged,377
+O005228,Late Delivery,304
+O010888,Damaged,131
+O013056,Damaged,246
+O009545,Damaged,162
+O001009,Late Delivery,182
+O013385,Late Delivery,385
+O011887,Late Delivery,356
+O015092,Damaged,92
+O003962,Customer Return,333
+O003323,Damaged,226
+O000802,Customer Return,155
+O011541,Customer Return,398
+O010448,Damaged,207
+O012630,Damaged,147
+O009768,Damaged,377
+O007691,Customer Return,249
+O006839,Damaged,264
+O005639,Late Delivery,68
+O013870,Damaged,241
+O006437,Late Delivery,137
+O009869,Damaged,56
+O007365,Late Delivery,115
+O008023,Damaged,329
+O009208,Late Delivery,121
+O000979,Damaged,220
+O009182,Damaged,191
+O012566,Damaged,296
+O006924,Customer Return,324
+O008233,Damaged,318
+O012155,Customer Return,54
+O007822,Late Delivery,343
+O015586,Damaged,241
+O012507,Damaged,142
+O000622,Late Delivery,300
+O014529,Late Delivery,240
+O012172,Customer Return,27
+O001436,Late Delivery,275
+O013854,Customer Return,392
+O001421,Late Delivery,220
+O001643,Customer Return,229
+O007318,Customer Return,79
+O005842,Damaged,194
+O015712,Late Delivery,53
+O016170,Late Delivery,230
+O007666,Customer Return,338
+O017070,Damaged,69
+O013369,Late Delivery,348
+O000082,Late Delivery,56
+O003190,Late Delivery,334
+O007369,Customer Return,220
+O008910,Customer Return,40
+O009726,Late Delivery,209
+O001551,Damaged,107
+O007932,Customer Return,196
+O003590,Damaged,251
+O017203,Customer Return,103
+O002062,Damaged,135
+O001893,Customer Return,108
+O011944,Damaged,216
+O017619,Damaged,147
+O009414,Damaged,329
+O008722,Customer Return,265
+O006639,Late Delivery,322
+O016379,Damaged,238
+O004957,Customer Return,219
+O013749,Late Delivery,222
+O008844,Damaged,113
+O006757,Customer Return,34
+O016614,Late Delivery,129
+O004343,Damaged,153
+O015261,Late Delivery,261
+O010595,Customer Return,344
+O007507,Damaged,197
+O013383,Late Delivery,353
+O011615,Customer Return,53
+O002747,Late Delivery,366
+O008727,Damaged,54
+O012799,Customer Return,21
+O014876,Customer Return,44
+O005250,Customer Return,368
+O016213,Damaged,289
+O010677,Damaged,114
+O011168,Damaged,108
+O016071,Damaged,228
+O012933,Customer Return,74
+O003641,Customer Return,203
+O001548,Customer Return,187
+O011729,Customer Return,385
+O009316,Late Delivery,178
+O003898,Damaged,166
+O012132,Late Delivery,64
+O009185,Late Delivery,390
+O004177,Damaged,317
+O002140,Damaged,93
+O011188,Damaged,379
+O005884,Customer Return,207
+O006916,Late Delivery,359
+O016084,Customer Return,112
+O007927,Late Delivery,232
+O009771,Late Delivery,153
+O005519,Late Delivery,159
+O000528,Damaged,49
+O014643,Damaged,322
+O003731,Damaged,271
+O009735,Customer Return,126
+O014063,Damaged,67
+O000310,Damaged,335
+O016722,Customer Return,376
+O007453,Late Delivery,111
+O006405,Damaged,34
+O015743,Damaged,56
+O000642,Damaged,316
+O010291,Late Delivery,171
+O003697,Damaged,134
+O015607,Late Delivery,363
+O014396,Damaged,301
+O001844,Damaged,254
+O011091,Customer Return,57
+O017575,Customer Return,246
+O007023,Damaged,175
+O005610,Late Delivery,320
+O013905,Customer Return,96
+O010365,Damaged,339
+O009533,Customer Return,164
+O009417,Customer Return,202
+O010569,Damaged,305
+O015400,Late Delivery,357
+O011819,Late Delivery,66
+O009587,Late Delivery,224
+O002052,Customer Return,291
+O014058,Late Delivery,45
+O016623,Customer Return,176
+O010217,Damaged,264
+O016136,Customer Return,356
+O005615,Damaged,392
+O013233,Late Delivery,293
+O014526,Late Delivery,201
+O000829,Late Delivery,65
+O005401,Late Delivery,223
+O004844,Late Delivery,373
+O001296,Customer Return,332
+O013737,Late Delivery,150
+O004644,Damaged,147
+O014715,Customer Return,138
+O012957,Late Delivery,63
+O011213,Customer Return,201
+O016426,Damaged,156
+O005395,Customer Return,257
+O003237,Late Delivery,59
+O010103,Customer Return,281
+O004050,Damaged,36
+O003947,Damaged,160
+O008053,Late Delivery,233
+O013506,Damaged,335
+O002309,Customer Return,272
+O001814,Late Delivery,56
+O011427,Damaged,230
+O017472,Damaged,70
+O001169,Customer Return,312
+O016513,Late Delivery,380
+O016143,Customer Return,221
+O012705,Customer Return,61
+O008304,Late Delivery,66
+O017383,Customer Return,306
+O013886,Late Delivery,183
+O013644,Late Delivery,114
+O012558,Customer Return,110
+O003996,Customer Return,268
+O014352,Customer Return,272
+O007796,Customer Return,79
+O003935,Late Delivery,161
+O009731,Damaged,95
+O015305,Customer Return,396
+O012888,Damaged,34
+O017554,Customer Return,134
+O005100,Damaged,196
+O017483,Customer Return,394
+O009371,Late Delivery,137
+O001458,Customer Return,396
+O012014,Late Delivery,119
+O003955,Damaged,340
+O002247,Late Delivery,204
+O014470,Damaged,307
+O003518,Damaged,75
+O008552,Damaged,380
+O002901,Damaged,48
+O016268,Damaged,207
+O007789,Damaged,75
+O001373,Late Delivery,161
+O000973,Damaged,115
+O016207,Damaged,147
+O007213,Customer Return,121
+O001043,Late Delivery,114
+O001290,Damaged,181
+O016992,Customer Return,261
+O010355,Customer Return,330
+O010840,Customer Return,51
+O002473,Customer Return,49
+O004965,Customer Return,227
+O013420,Damaged,397
+O006592,Damaged,382
+O008163,Damaged,105
+O001803,Damaged,159
+O008715,Customer Return,284
+O012671,Customer Return,164
+O002319,Customer Return,243
+O001126,Late Delivery,398
+O003993,Damaged,96
+O014445,Damaged,347
+O013671,Damaged,171
+O007060,Customer Return,232
+O011380,Late Delivery,389
+O000207,Customer Return,40
+O010684,Late Delivery,72
+O017440,Customer Return,296
+O011716,Damaged,177
+O004905,Late Delivery,119
+O005981,Damaged,66
+O005944,Late Delivery,201
+O002408,Customer Return,28
+O004332,Customer Return,98
+O013322,Damaged,283
+O013774,Late Delivery,207
+O006323,Customer Return,332
+O008428,Damaged,277
+O002102,Late Delivery,338
+O015219,Customer Return,320
+O007834,Late Delivery,134
+O005358,Customer Return,90
+O001699,Damaged,117
+O003223,Damaged,105
+O004409,Customer Return,221
+O015279,Late Delivery,303
+O010624,Damaged,304
+O007362,Late Delivery,53
+O011070,Late Delivery,98
+O004715,Customer Return,45
+O001263,Customer Return,266
+O002865,Late Delivery,165
+O013585,Late Delivery,228
+O008424,Customer Return,63
+O014565,Customer Return,158
+O000814,Late Delivery,273
+O011289,Damaged,253
+O001995,Damaged,196
+O015096,Damaged,181
+O007425,Late Delivery,286
+O014548,Damaged,26
+O001526,Late Delivery,67
+O009510,Late Delivery,236
+O012037,Customer Return,315
+O001639,Late Delivery,277
+O005876,Damaged,384
+O009841,Late Delivery,87
+O010349,Damaged,189
+O016212,Damaged,195
+O006011,Damaged,205
+O015511,Late Delivery,102
+O003425,Damaged,292
+O009386,Late Delivery,186
+O014432,Damaged,54
+O005909,Damaged,178
+O007366,Damaged,332
+O010381,Late Delivery,51
+O004862,Customer Return,323
+O003445,Damaged,37
+O014460,Late Delivery,87
+O004428,Late Delivery,58
+O015893,Damaged,74
+O005708,Customer Return,312
+O017375,Customer Return,83
+O008034,Damaged,347
+O006812,Damaged,234
+O008200,Customer Return,236
+O009832,Damaged,354
+O009738,Late Delivery,177
+O008349,Damaged,148
+O011969,Damaged,364
+O009303,Late Delivery,330
+O008078,Damaged,126
+O007720,Damaged,192
+O014604,Customer Return,272
+O004133,Damaged,33
+O013510,Damaged,125
+O005907,Late Delivery,311
+O003749,Late Delivery,194
+O013675,Customer Return,141
+O006645,Damaged,105
+O009286,Late Delivery,91
+O017392,Damaged,94
+O000416,Late Delivery,60
+O012634,Damaged,182
+O016972,Customer Return,237
+O009554,Damaged,292
+O012216,Customer Return,113
+O016107,Damaged,226
+O003982,Damaged,276
+O009240,Damaged,365
+O011347,Damaged,301
+O000463,Customer Return,233
+O002861,Customer Return,81
+O000934,Damaged,315
+O014554,Late Delivery,379
+O011622,Customer Return,93
+O013305,Customer Return,211
+O013351,Customer Return,128
+O008098,Customer Return,359
+O005931,Damaged,274
+O001036,Damaged,34
+O004194,Customer Return,343
+O009395,Damaged,108
+O001181,Late Delivery,90
+O005617,Damaged,343
+O014180,Late Delivery,290
+O000167,Customer Return,214
+O012539,Customer Return,322
+O001809,Late Delivery,86
+O000333,Customer Return,87
+O013453,Customer Return,307
+O012582,Late Delivery,83
+O007750,Customer Return,139
+O004984,Late Delivery,229
+O008956,Customer Return,232
+O006309,Damaged,291
+O000962,Damaged,190
+O008988,Customer Return,319
+O015307,Customer Return,146
+O014058,Late Delivery,171
+O009072,Late Delivery,311
+O006188,Late Delivery,345
+O013447,Damaged,371
+O006087,Damaged,122
+O012491,Customer Return,186
+O000441,Late Delivery,142
+O011410,Late Delivery,170
+O008513,Customer Return,115
+O005511,Customer Return,318
+O009072,Damaged,383
+O006375,Late Delivery,304
+O003651,Customer Return,399
+O006973,Late Delivery,135
+O003775,Damaged,359
+O002664,Late Delivery,356
+O007170,Late Delivery,208
+O008873,Customer Return,140
+O004496,Customer Return,71
+O005615,Customer Return,355
+O004225,Late Delivery,192
+O012149,Customer Return,87
+O008322,Damaged,216
+O011403,Damaged,303
+O006117,Late Delivery,206
+O001694,Late Delivery,101
+O004915,Damaged,346
+O006226,Late Delivery,67
+O000772,Customer Return,197
+O007705,Late Delivery,81
+O012994,Customer Return,166
+O014860,Late Delivery,145
+O015041,Late Delivery,249
+O013968,Damaged,66
+O001834,Late Delivery,255
+O011442,Late Delivery,334
+O010041,Customer Return,25
+O014326,Customer Return,164
+O004120,Customer Return,57
+O000189,Damaged,117
+O001162,Damaged,189
+O016709,Late Delivery,191
+O005704,Customer Return,98
+O008030,Customer Return,383
+O005421,Customer Return,355
+O013451,Customer Return,59
+O011268,Damaged,46
+O009144,Late Delivery,276
+O003801,Customer Return,273
+O000178,Late Delivery,321
+O006838,Damaged,230
+O014893,Customer Return,155
+O017105,Customer Return,62
+O016078,Customer Return,257
+O003062,Late Delivery,210
+O010929,Damaged,352
+O016614,Damaged,255
+O003288,Damaged,117
+O016583,Damaged,169
+O017920,Damaged,217
+O015858,Late Delivery,199
+O005758,Damaged,208
+O007779,Late Delivery,146
+O005122,Customer Return,35
+O001682,Damaged,146
+O001692,Damaged,392
+O016124,Customer Return,237
+O006269,Customer Return,197
+O003966,Customer Return,177
+O010461,Customer Return,279
+O001965,Customer Return,68
+O015006,Customer Return,107
+O002404,Damaged,273
+O007141,Customer Return,394
+O014774,Damaged,190
+O011005,Damaged,28
+O004063,Late Delivery,266
+O001633,Damaged,62
+O010889,Damaged,46
+O017399,Late Delivery,156
+O011334,Customer Return,162
+O002823,Customer Return,298
+O002217,Damaged,82
+O015270,Late Delivery,397
+O017215,Damaged,185
+O004650,Customer Return,140
+O017582,Damaged,141
+O015392,Late Delivery,75
+O016891,Customer Return,93
+O009144,Damaged,269
+O000320,Damaged,363
+O013950,Customer Return,269
+O007093,Late Delivery,191
+O002652,Customer Return,108
+O016601,Damaged,36
+O006090,Late Delivery,221
+O001358,Customer Return,155
+O013699,Damaged,400
+O005308,Customer Return,169
+O000578,Damaged,213
+O008972,Late Delivery,41
+O002635,Damaged,295
+O001685,Late Delivery,331
+O007717,Damaged,147
+O005636,Late Delivery,386
+O016831,Damaged,84
+O001577,Customer Return,339
+O013060,Customer Return,246
+O015438,Customer Return,387
+O000555,Damaged,269
+O008490,Damaged,232
+O016601,Damaged,29
+O006328,Customer Return,225
+O015289,Late Delivery,84
+O003838,Damaged,82
+O014955,Damaged,109
+O017179,Late Delivery,197
+O012742,Damaged,369
+O004135,Customer Return,307
+O013112,Customer Return,315
+O002477,Late Delivery,274
+O002458,Late Delivery,90
+O017061,Customer Return,282
+O011184,Late Delivery,374
+O003855,Late Delivery,260
+O016217,Damaged,291
+O004419,Late Delivery,231
+O014626,Late Delivery,171
+O015849,Customer Return,207
+O007430,Customer Return,58
+O001882,Damaged,86
+O009325,Late Delivery,56
+O002088,Customer Return,54
+O002500,Customer Return,268
+O012512,Customer Return,197
+O000115,Damaged,330
+O008834,Damaged,334
+O005090,Customer Return,254
+O009672,Customer Return,180
+O014420,Damaged,324
+O001332,Late Delivery,349
+O016270,Customer Return,170
+O013136,Damaged,311
+O009661,Customer Return,352
+O000900,Customer Return,224
+O010670,Customer Return,223
+O017820,Customer Return,216
+O007172,Customer Return,34
+O002980,Customer Return,126
+O016297,Customer Return,214
+O014357,Late Delivery,20
+O014101,Customer Return,36
+O010746,Customer Return,175
+O005792,Late Delivery,38
+O001299,Late Delivery,291
+O002155,Late Delivery,358
+O012709,Damaged,97
